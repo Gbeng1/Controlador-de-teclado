@@ -21,10 +21,6 @@ O resultado é armazenado em um registrador e exibido em displays de 7 segmentos
 - Registrador
 - Display de 7 segmentos
 
-## 📷 Circuito
-
-*(Cole aqui as imagens do seu circuito)*
-
 ## 🚧 Próximos Passos
 
 Este módulo será a base de entrada de uma calculadora digital completa. As próximas etapas incluem:
